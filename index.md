@@ -9,3 +9,5 @@ My professional values follow three principles
 - conducting culturally informed and theoretically motivated research that embraces diversity at all levels
 - publishing open-access and increasing the accessibility of research to a broader audience
 - building an ecosystem for interdisciplinary researchers and mentoring the next generation of cognitive scientists
+
+Fun fact: My most-cited article is about [space debris](https://doi.org/10.5334/ijc.1275).
